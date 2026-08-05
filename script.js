@@ -1,9 +1,14 @@
-let noGrid = prompt("Enter the number of squares per side (maximum 100):");
+let noGrid = 16;
 
-let widthGrids = 620 / noGrid;
-let heightGrids = 580 / noGrid;
+let containerWidth = 620;
+let containerHeight = 580;
+
+let widthGrids = containerWidth / noGrid;
+let heightGrids = containerHeight / noGrid;
 
 const container = document.querySelector(".container");
+// container.parentElement.style.width = `${containerWidth}px`;
+// container.parentElement.style.height = `${containerHeight}px`;
 
 function divChilds(num) {
     for (let i = 1; i <= num; i++) {
@@ -25,4 +30,11 @@ function divChilds(num) {
 let noOfDivs = noGrid * noGrid;
 
 divChilds(noOfDivs);
+
+// const button = document.querySelector(".resizeGrid");
+// button.addEventListener("click", () => {
+//     noGrid = prompt("Enter the number of squares per side (maximum 100):");
+//     let newdiv = noGrid * noGrid;
+//     divChilds(newdiv);
+// });
 
