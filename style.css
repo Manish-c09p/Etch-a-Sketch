@@ -1,11 +1,12 @@
 body {
-    font-family: "Roboto Mono", monospace;
     font-size: 25px;
-    margin: 0;
 }
 
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Mono", monospace;
 }
 
 .parent {
@@ -17,20 +18,26 @@ body {
 .container {
     display: flex;
     flex-wrap: wrap;
-    width: 520px;
-    height: 520px;
+    width: 620px;
+    height: 580px;
     /* border: 3px solid black; */
     /* opacity: 0.2; */
 }
 
 .cell {
-    width: 32.5px;;
-    height: 32.5px;
-    border: 2px solid black;
+    /* width: 32.5px;
+    height: 32.5px; */
+    border: 1px solid black;
     opacity: 0.2;
 }
 
-/* .cell:hover {
-    background-color: black;
-    opacity: 1;
-} */
+.resizeGrid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px;
+}
+
+button {
+    font-size: 30px;
+}
