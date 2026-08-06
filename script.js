@@ -32,13 +32,19 @@ let noOfDivs = noGrid * noGrid;
 divChilds(noOfDivs);
 
 const button = document.querySelector(".resizeGrid");
-button.removeEventListener("click", divChilds);
+
 button.addEventListener("click", () => {
-    while(container.firstElementChild){
-        container.removeChild(container.firstElementChild);
+
+    noGrid = Number(prompt("Enter the number of squares per side (maximum 100):"));
+    console.log(`Number(${noGrid})`);
+    if (0 < noGrid && noGrid <= 100) {
+        while (container.firstElementChild) {
+            container.removeChild(container.firstElementChild);
+        }
+        let newdiv = noGrid * noGrid;
+        divChilds(newdiv);
+    } else {
+        alert("Please enter a valid number !!");
     }
-    noGrid = prompt("Enter the number of squares per side (maximum 100):");
-    let newdiv = noGrid * noGrid;
-    divChilds(newdiv);
 });
 
