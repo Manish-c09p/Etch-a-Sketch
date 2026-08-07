@@ -29,12 +29,9 @@ h1 {
     width: 620px;
     height: 580px;
     border: 2px solid black;
-    /* opacity: 0.2; */
 }
 
 .cell {
-    /* width: 32.5px;
-    height: 32.5px; */
     border: 1px solid grey;
     opacity: 0.075;
     cursor: pointer;
