@@ -9,6 +9,14 @@ body {
     font-family: "Roboto Mono", monospace;
 }
 
+h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    color: rgb(58, 57, 57);
+}
+
 .parent {
     display: flex;
     justify-content: center;
@@ -20,15 +28,16 @@ body {
     flex-wrap: wrap;
     width: 620px;
     height: 580px;
-    /* border: 3px solid black; */
+    border: 2px solid black;
     /* opacity: 0.2; */
 }
 
 .cell {
     /* width: 32.5px;
     height: 32.5px; */
-    border: 1px solid black;
-    opacity: 0.2;
+    border: 1px solid grey;
+    opacity: 0.075;
+    cursor: pointer;
 }
 
 .resizeGrid {
@@ -40,4 +49,12 @@ body {
 
 button {
     font-size: 30px;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border: 2px solid #3882F6;
+    border-radius: 5px;
+    padding: 7px 15px;
+    cursor: pointer;
+    outline: none;
+
 }

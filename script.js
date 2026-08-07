@@ -7,22 +7,34 @@ const container = document.querySelector(".container");
 // container.parentElement.style.width = `${containerWidth}px`;
 // container.parentElement.style.height = `${containerHeight}px`;
 
+
 function divChilds(num) {
     for (let i = 1; i <= num; i++) {
         const child = document.createElement("div");
         child.classList.add("cell");
         container.appendChild(child);
+
+        let count = 0;
         // console.log("Is it working");
 
-        let widthGrids = containerWidth / noGrid;
-        let heightGrids = containerHeight / noGrid;
+        let widthGrids = 100 / noGrid;
+        let heightGrids = 100 / noGrid;
 
-        child.style.width = widthGrids + "px";
-        child.style.height = heightGrids + "px";
+        child.style.width = widthGrids + "%";
+        child.style.height = heightGrids + "%";
 
         child.addEventListener("mouseenter", () => {
-            child.style.backgroundColor = "black";
-            child.style.opacity = 0.7;
+
+            let r = Math.floor(Math.random() * 256);
+            let g = Math.floor(Math.random() * 256);
+            let b = Math.floor(Math.random() * 256);
+            child.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+
+            if (count < 10){
+                count++;
+                child.style.opacity = count * 0.1;
+            }
+
         });
     }
 }
